@@ -42,6 +42,6 @@
 ---
 
 ## Submission Links
-- **Task Blog Link:** https://www.freeinternships.in/blog/
-- **Live Demo:** *(Add your GitHub Pages / Netlify / Vercel URL here)*
-- **YouTube Walkthrough:** *(Add your YouTube demo video link here)*
+- **Task Blog Link:https://github.com/Hariharan417/Commision-pro.git
+- **Live Demo:** *(https://youtu.be/4QAhTSxDSko)*
+- **YouTube Walkthrough:** *(https://youtu.be/4QAhTSxDSko)*
