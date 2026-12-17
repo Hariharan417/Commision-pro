@@ -35,7 +35,7 @@
 ## How to Run Locally
 1. Clone this repository:
    ```bash
-   git clone https://github.com/your-username/agent-commission-system.git
+   https://github.com/Hariharan417/Commision-pro.git
    ```
 2. Open the project folder and launch `index.html` in any web browser.
 
